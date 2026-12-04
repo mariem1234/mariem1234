@@ -1,16 +1,12 @@
-## Hi there 👋
+# Hi, I'm Mariem 👋
+Computer science student (Master's in cybersecurity, Italy, starting soon).
+I'm building skills in security applied to fashion and luxury:
+anti-counterfeiting, e-commerce security and data privacy.
 
-<!--
-**mariem1234/mariem1234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Currently learning
+- Linux and networking
+- Python for security
+- CTF challenges (OverTheWire, TryHackMe, PicoCTF)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goal
+A doctoral research project (CIFRE) combining cybersecurity and fashion.
